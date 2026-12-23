@@ -1,6 +1,3 @@
 /.venv/
-/.venv-linux/
-/build/
-/_CPack_Packages/
 .pyc
 __pycache__
